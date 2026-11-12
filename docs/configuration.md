@@ -11,7 +11,7 @@ die Anwendung dieselben drei Einstellungen:
 | `DATENINFRASTRUKTUR_CATALOG_DATABASE_PASSWORD` | Privates Runtime-Secret der Rolle |
 
 Beim Start und für Readiness werden Rolle, Berechtigungsgrenze und
-`api_public` geprüft. Ohne passenden DB-Vertrag schlägt der Start fehl.
+`di_api_public` geprüft. Ohne passenden DB-Vertrag schlägt der Start fehl.
 `/actuator/health`, `/actuator/health/liveness`,
 `/actuator/health/readiness` und `/actuator/info` geben keine Datenbankdetails
 aus. Fehlermeldungen werden durch `spring.web.error.include-stacktrace=never`

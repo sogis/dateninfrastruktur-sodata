@@ -1,11 +1,13 @@
 # Öffentlicher PostgreSQL-Katalog
 
-Sodata liest `api_public` mit der dedizierten Rolle `di_public`.
+Sodata liest `di_api_public` mit der dedizierten Rolle `di_public`.
 Die kurze read-only Repeatable-Read-Transaktion liefert Treffer und Facetten
 aus demselben Stand. Die nächste Anfrage sieht neue committete Metadaten und
 Versionen. Ein Datenbankausfall ergibt 503 für betroffene Seiten; Liveness
-bezieht sich auf den Prozess. Die Rolle darf Basis-, Storage-, Grant- und
-Audittabellen weder lesen noch verändern.
+bezieht sich auf den Prozess. Die Rolle darf Fachtabellen, darunter Rechte und
+Anlieferungen, weder lesen noch verändern. Office-TIDs sind Text. Themes,
+Keywords und Kontakte stehen in eigenen Sichten. Für die Detailansicht wird
+der erste Kontakt in TID-Reihenfolge verwendet.
 
 - `/` und `/datasets`: Suche, Facetten für Thema/Amt/Änderungszeit/Ressourcentyp,
   Sortierung, Karten-/Listenansicht und Pagination.
