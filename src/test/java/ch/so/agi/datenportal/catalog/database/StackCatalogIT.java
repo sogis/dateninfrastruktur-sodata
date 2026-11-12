@@ -23,7 +23,7 @@ class StackCatalogIT {
             assertEquals(0, page.locator("main a[href^='/downloads/']").count());
             assertTrue(page.locator("main").innerText().contains("Browserkontakt"));
             assertEquals(200, page.navigate(gateway + "/datasets/s1f-browser/structure-quality-origin").status());
-            assertTrue(page.locator("main").innerText().contains("S1 Browserangebot"));
+            assertEquals("Struktur, Qualität und Herkunft", page.locator("main h1").innerText());
         }
     }
 }
